@@ -1,0 +1,11 @@
+{
+  "manifestVersion": 1,
+  "creator": "pixel-forge",
+  "titleId": "65a6abbb-5550-4077-81fb-ed37f58df4e2",
+  "version": "1.0.0",
+  "build": {
+    "type": "static",
+    "outputDir": "."
+  },
+  "capabilities": []
+}
